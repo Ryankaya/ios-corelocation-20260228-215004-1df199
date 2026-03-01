@@ -1,0 +1,63 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "0657be8acd9e4648cca5553755142e601e65161bc145741d34068ffbff7f1be7"
+    }
+  ],
+  "containerPath" : "/Users/halilturankaya/Documents/Apps/Weekly Unique iOS Repo/ios-corelocation-20260228-215004-1df199/ios-corelocation-20260228-215004-1df199.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "undefined_arch",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : true,
+      "platform" : "iphonesimulator",
+      "sdk" : "iphonesimulator26.2",
+      "sdkVariant" : "iphonesimulator",
+      "supportedArchitectures" : [
+        "i386",
+        "x86_64"
+      ],
+      "targetArchitecture" : "undefined_arch"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/halilturankaya/Documents/Apps/Weekly Unique iOS Repo/ios-corelocation-20260228-215004-1df199/.derived-data/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/halilturankaya/Documents/Apps/Weekly Unique iOS Repo/ios-corelocation-20260228-215004-1df199/.derived-data/Build/Products",
+      "derivedDataPath" : "/Users/halilturankaya/Documents/Apps/Weekly Unique iOS Repo/ios-corelocation-20260228-215004-1df199/.derived-data",
+      "indexDataStoreFolderPath" : "/Users/halilturankaya/Documents/Apps/Weekly Unique iOS Repo/ios-corelocation-20260228-215004-1df199/.derived-data/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/halilturankaya/Documents/Apps/Weekly Unique iOS Repo/ios-corelocation-20260228-215004-1df199/.derived-data/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/halilturankaya/Documents/Apps/Weekly Unique iOS Repo/ios-corelocation-20260228-215004-1df199/.derived-data/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "CODE_SIGNING_ALLOWED" : "NO"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

@@ -1,0 +1,20 @@
+name: ios-corelocation-20260228-215004-1df199
+options:
+  bundleIdPrefix: com.ryankaya
+settings:
+  base:
+    SWIFT_VERSION: 5.9
+    IPHONEOS_DEPLOYMENT_TARGET: 17.0
+targets:
+  ios-corelocation-20260228-215004-1df199:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ryankaya.ios-corelocation-20260228-215004-1df199
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "This sample reads your current location to demonstrate Core Location."
